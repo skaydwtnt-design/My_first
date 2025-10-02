@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مشروعي حق html</title>
+    <style>
+        /* أنماط التصميم الأساسية */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background-color: #e91e63;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        
+        nav {
+            background-color: #c2185b;
+            padding: 0.5rem;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+        
+        nav ul li {
+            margin: 0 15px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 5px 10px;
+            border-radius: 3px;
+            
+        }
+        
+        nav ul li a:hover {
+            background-color: #ad1457;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #fce4ec;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .hero h2 {
+            color: #c2185b;
+            margin-bottom: 15px;
+        }
+        
+        .about {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        
+        .contact-info {
+            background-color: #f3e5f5;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .product-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            
+        }
+        
+        .product-image {
+            height: 200px;
+            background-color: #f5f5f5;
+            display: flex;
+
+        }
+        
+        .product-info {
+            padding: 15px;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        
+        /* إخفاء الصفحات غير النشطة */
+        .page {
+            display: none;
+        }
+        
+        .active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- رأس الصفحة -->
+    <header>
+        <h1>محل الهدايا الجميلة</h1><h3>محمد المراني معمر عامر</h3>
+    </header>
+    
+    <!-- شريط التنقل -->
+    <nav>
+        <ul>
+            <li><a href="#" onclick="showPage('home')">الرئيسية</a></li>
+            <li><a href="#" onclick="showPage('products')">المنتجات</a></li>
+        </ul>
+    </nav>
+    
+    <!-- المحتوى الرئيسي -->
+    <div class="container">
+        <!-- الصفحة الرئيسية -->
+        <div id="home" class="page active">
+            <section class="hero">
+                <h2>مرحباً بكم في محل الهدايا الجميلة</h2>
+                <p>اكتشفوا تشكيلتنا الرائعة من الهدايا المناسبة لكل المناسبات</p>
+            </section>
+            
+            <section class="about">
+                <h2>عن المحل</h2>
+                <p>نحن متجر هدايا متخصص نقدم تشكيلة واسعة من الهدايا الفريدة والراقية. تأسس متجرنا عام 2020، ونحن نفتخر بتقديم أفضل المنتجات لعملائنا الكرام.</p>
+                <p>نحرص على اختيار كل منتج بعناية فائقة لضمان جودته وتناسبه مع مختلف الأذواق والمناسبات.</p>
+            </section>
+            
+            <section class="contact-info">
+                <h2>اتصل بنا</h2>
+                <p>هاتف: 776484672</p>
+                <p>البريد الإلكتروني: alrbidy333alswady.com</p>
+                <p>العنوان: شارع جمعان، عمران</p>
+            </section>
+        </div>
+        
+        <!-- صفحة المنتجات -->
+        <div id="products" class="page">
+            <h2>منتجاتنا</h2>
+            <div class="products-grid">
+                <!-- المنتج 1 -->
+                <div class="product-card">
+                    <img src="wardd.png" class="product-image" >
+                    
+                    
+                    <div class="product-info">
+                        
+                        <h3>باقة ورد طبيعي</h3>
+                        <p>باقة ورد طبيعي فاخرة من أجمل الأزهار</p>
+                        <p>السعر: 4500 ريال</p>
+                    </div>
+                </div>
+                
+                <!-- المنتج 2 -->
+                <div class="product-card">
+                    <img src="moha.PNG" class="product-image" >
+                   
+                    <div class="product-info">
+                        <h3>علبة شوكولاتة فاخرة</h3>
+                        <p>علبة شوكولاتة فاخرة</p>
+                        <p>السعر: 5000 ريال</p>
+                    </div>
+                </div>
+                
+                <!-- المنتج 3 -->
+                <div class="product-card">
+                    <img src="seah.jpeg" class="product-image" >
+                    <div class="product-info">
+                        
+                        <h3>ساعة حائط أنيقة</h3>
+                    
+                        <p>ساعة حائط بتصميم عصري وأنيق</p>
+                        <p>السعر: 9200 ريال</p>
+                    </div>
+                </div>
+                
+                <!-- المنتج 4 -->
+                <div class="product-card">
+                    <img src="mgoh.jpg" class="product-image" >
+                    
+                    <div class="product-info">
+                        <h3>مجوهرات فضية</h3>
+                        <p>قطعة مجوهرات فضية عالية الجودة</p>
+                        <p>السعر: 2000 ريال</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- تذييل الصفحة -->
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2023 محل الهدايا الجميلة</p>
+    </footer>
+    
+    <script>
+        // دالة للتبديل بين الصفحات
+        function showPage(pageId) {
+            // إخفاء جميع الصفحات
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // إظهار الصفحة المطلوبة
+            document.getElementById(pageId).classList.add('active');
+        }
+    </script>
+</body>
+</html>
